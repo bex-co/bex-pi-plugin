@@ -1,0 +1,35 @@
+{
+  "name": "@bex/pi-bex",
+  "version": "1.0.0",
+  "description": "bex for the Pi coding agent: bex's skills and lazy access to the bex MCP server.",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bex-co/bex-pi-plugin.git"
+  },
+  "homepage": "https://github.com/bex-co/bex-pi-plugin#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "dependencies": {
+    "pi-mcp-adapter": "7.0.1"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
