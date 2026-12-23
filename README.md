@@ -39,6 +39,8 @@ pi update --extensions
 pi remove https://github.com/bex-co/bex-pi-plugin
 ```
 
+If you installed the package from `https://github.com/bex-co/bex`, run `pi remove https://github.com/bex-co/bex` before you install it from here. That source still updates, but it clones all of bex.
+
 ## Development
 
 This package is generated from [`plugins/pi/bex`](https://github.com/bex-co/bex/tree/main/plugins/pi/bex) in bex's repository, where its tests run. Open issues and pull requests there.
